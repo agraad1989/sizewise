@@ -1,0 +1,49 @@
+{
+  "_note": "SAMPLE DATA ONLY. Part numbers and prices are fictional placeholders. Replace with data from official QuickSpecs and your real price list.",
+  "chassis": [
+    {"pn": "SRV-HPE-2U-8SFF",  "vendor": "HPE",  "name": "2U 8xSFF NVMe/SAS chassis",  "bays": 8,  "pcie_slots": 6, "max_sockets": 2, "dimm_channels": 8, "dimm_slots_per_socket": 16, "price": 4000},
+    {"pn": "SRV-HPE-2U-24SFF", "vendor": "HPE",  "name": "2U 24xSFF NVMe/SAS chassis", "bays": 24, "pcie_slots": 8, "max_sockets": 2, "dimm_channels": 8, "dimm_slots_per_socket": 16, "price": 5500},
+    {"pn": "SRV-DELL-2U-8SFF", "vendor": "Dell", "name": "2U 8xSFF NVMe/SAS chassis",  "bays": 8,  "pcie_slots": 6, "max_sockets": 2, "dimm_channels": 8, "dimm_slots_per_socket": 16, "price": 4100},
+    {"pn": "SRV-DELL-2U-24SFF","vendor": "Dell", "name": "2U 24xSFF NVMe/SAS chassis", "bays": 24, "pcie_slots": 8, "max_sockets": 2, "dimm_channels": 8, "dimm_slots_per_socket": 16, "price": 5600}
+  ],
+  "cpu": [
+    {"pn": "CPU-A-16C-30", "model": "Sample CPU 16C 3.0GHz", "cores": 16, "base_ghz": 3.0, "tdp": 150, "price": 1800},
+    {"pn": "CPU-A-24C-26", "model": "Sample CPU 24C 2.6GHz", "cores": 24, "base_ghz": 2.6, "tdp": 185, "price": 2900},
+    {"pn": "CPU-A-32C-24", "model": "Sample CPU 32C 2.4GHz", "cores": 32, "base_ghz": 2.4, "tdp": 205, "price": 4300},
+    {"pn": "CPU-A-32C-30", "model": "Sample CPU 32C 3.0GHz", "cores": 32, "base_ghz": 3.0, "tdp": 250, "price": 6200},
+    {"pn": "CPU-A-48C-22", "model": "Sample CPU 48C 2.2GHz", "cores": 48, "base_ghz": 2.2, "tdp": 270, "price": 8000}
+  ],
+  "dimm": [
+    {"pn": "MEM-32G",  "gb": 32,  "price": 220},
+    {"pn": "MEM-64G",  "gb": 64,  "price": 420},
+    {"pn": "MEM-128G", "gb": 128, "price": 1000},
+    {"pn": "MEM-256G", "gb": 256, "price": 2600}
+  ],
+  "drive": [
+    {"pn": "DRV-SAS-SSD-1.92T", "type": "sas_ssd", "tb": 1.92, "price": 450},
+    {"pn": "DRV-SAS-SSD-3.84T", "type": "sas_ssd", "tb": 3.84, "price": 800},
+    {"pn": "DRV-NVME-3.84T",    "type": "nvme",    "tb": 3.84, "price": 1000},
+    {"pn": "DRV-NVME-7.68T",    "type": "nvme",    "tb": 7.68, "price": 1800}
+  ],
+  "raid_controller": [
+    {"pn": "CTRL-SAS-HW-RAID", "for": "sas_ssd", "price": 600},
+    {"pn": "CTRL-NVME-TRIMODE", "for": "nvme",   "price": 700}
+  ],
+  "nic": [
+    {"pn": "NIC-2P-10G",  "speed_gbps": 10, "ports": 2, "price": 300},
+    {"pn": "NIC-2P-25G",  "speed_gbps": 25, "ports": 2, "price": 600},
+    {"pn": "NIC-2P-100G", "speed_gbps": 100, "ports": 2, "price": 1800}
+  ],
+  "hba": [
+    {"pn": "HBA-2P-FC16", "speed_gbps": 16, "ports": 2, "price": 1500},
+    {"pn": "HBA-2P-FC32", "speed_gbps": 32, "ports": 2, "price": 2400}
+  ],
+  "psu": [
+    {"pn": "PSU-800W-PLAT",  "watts": 800,  "price": 250},
+    {"pn": "PSU-1600W-PLAT", "watts": 1600, "price": 450},
+    {"pn": "PSU-2400W-TITAN","watts": 2400, "price": 800}
+  ],
+  "mgmt_license": [
+    {"pn": "LIC-MGMT-ADV", "name": "iLO Advanced / iDRAC Enterprise (sample)", "price": 400}
+  ]
+}
